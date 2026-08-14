@@ -1,0 +1,12 @@
+.hallmark/
+.local-server*.log
+design-references/
+docs/
+jisoo/
+scripts/
+assets/images/*
+!assets/images/iu-winning-home-hero-enhanced.png
+assets/source/ASSET_MANIFEST.md
+assets/source/README.md
+assets/source/portraits/
+

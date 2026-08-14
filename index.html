@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="一个非商业、非官方的 IU 编辑型个人档案，记录她的音乐、表演与公开表达。"
+    />
+    <meta name="theme-color" content="#f3efe7" />
+    <title>IU 档案 · 非官方编辑致敬</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-route="home">
+    <a class="skip-link" href="#app-main">跳至主要内容</a>
+
+    <div class="site-shell">
+      <span class="registration registration--top-left" aria-hidden="true"></span>
+      <span class="registration registration--top-right" aria-hidden="true"></span>
+      <span class="registration registration--bottom-left" aria-hidden="true"></span>
+      <span class="registration registration--bottom-right" aria-hidden="true"></span>
+
+      <header class="site-header" id="site-header">
+        <a class="site-brand" href="#/home" aria-label="IU 档案首页">
+          <span class="site-brand__name">IU</span>
+          <span class="site-brand__meta">人物档案</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="打开导航"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          title="打开导航"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="主导航">
+          <a href="#/home" data-route-link="home">首页</a>
+          <a href="#/about" data-route-link="about">档案</a>
+          <a href="#/music" data-route-link="music">音乐</a>
+          <a href="#/acting" data-route-link="acting">表演</a>
+          <a href="#/words" data-route-link="words">表达</a>
+          <a href="#/archive" data-route-link="archive">关于</a>
+        </nav>
+
+        <p class="site-counter" aria-hidden="true">
+          <span id="header-index">01</span><span>/ 06</span>
+        </p>
+      </header>
+
+      <main id="app-main" tabindex="-1">
+        <section class="page-view home-view" data-page="home" aria-labelledby="home-title">
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+
+          <div class="home-hero">
+            <img
+              class="home-portrait"
+              src="./assets/images/iu-winning-home-hero-enhanced.png"
+              alt="IU 金发造型与彩色花材构成的《The Winning》横向肖像"
+            />
+            <div class="home-copy">
+              <p class="home-kicker">李知恩 · 首尔 · 2008 至今</p>
+              <h1 class="home-monogram" id="home-title">IU</h1>
+              <p class="home-tagline">为每个年纪歌唱。<br />为每段季节讲述。</p>
+              <p class="home-summary">她把成长写进歌里，也把别人的人生留在角色里。</p>
+              <p class="home-roles">创作歌手 · 制作人 · 演员</p>
+              <div class="home-actions" aria-label="主要入口">
+                <a class="action-link action-link--primary" href="#/music">进入音乐 <span aria-hidden="true">→</span></a>
+                <a class="action-link" href="#/acting">进入表演 <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+            <p class="page-folio" aria-hidden="true"><span>01</span><i></i><span>06</span></p>
+          </div>
+
+          <div class="home-teasers" aria-label="内容预览">
+            <a href="#/music">
+              <span>音乐</span>
+              <strong>私人感受如何成为跨世代的回声</strong>
+              <i aria-hidden="true">01</i>
+            </a>
+            <a href="#/acting">
+              <span>角色</span>
+              <strong>从李至安到成熙珠，进入不同女性的人生</strong>
+              <i aria-hidden="true">02</i>
+            </a>
+            <a href="#/words">
+              <span>表达</span>
+              <strong>关于成长、爱、观众与继续生活</strong>
+              <i aria-hidden="true">03</i>
+            </a>
+          </div>
+        </section>
+
+        <section class="page-view about-view" data-page="about" aria-labelledby="about-title" hidden>
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+          <div class="about-grid">
+            <header class="about-heading">
+              <h1 class="display-title" id="about-title">Archive</h1>
+              <p class="section-lede">两个名字，一位不断生长的创作者。</p>
+              <p class="section-copy">
+                在舞台上，她是 IU；在演员表中，她是李知恩。两个名字共同记录一位创作者如何在音乐、表演与公众生活中逐渐找到自己的语言。
+              </p>
+            </header>
+
+            <div class="identity-links" aria-label="双重职业身份">
+              <a href="#/music">
+                <span>01</span>
+                <strong>IU / 音乐</strong>
+                <i aria-hidden="true">→</i>
+              </a>
+              <a href="#/acting">
+                <span>02</span>
+                <strong>李知恩 / 表演</strong>
+                <i aria-hidden="true">→</i>
+              </a>
+            </div>
+
+            <figure class="contact-sheet" id="timeline-visual" aria-live="polite">
+              <figcaption>
+                <span id="timeline-visual-year">2026 · 07 / 07</span>
+                <span id="timeline-visual-title">Perfect Crown</span>
+              </figcaption>
+              <img
+                class="contact-sheet__main"
+                id="timeline-image-main"
+                src="./assets/source/acting/still-perfect-crown-timeline.jpg"
+                alt="IU 与边佑锡在《Perfect Crown》中饰演成熙珠与大君李安"
+              />
+              <img
+                class="contact-sheet__small contact-sheet__small--top"
+                id="timeline-image-detail"
+                src="./assets/source/acting/still-perfect-crown-timeline.jpg"
+                alt=""
+              />
+              <img
+                class="contact-sheet__small contact-sheet__small--bottom"
+                id="timeline-image-context"
+                src="./assets/source/acting/still-perfect-crown-timeline.jpg"
+                alt=""
+              />
+            </figure>
+
+            <ol class="timeline" aria-label="可选择的职业时间线">
+              <li>
+                <button class="timeline__item" type="button" data-timeline="0" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2008">2008</time><span><strong>出道</strong>十五岁，以首张 EP 开启独唱歌手生涯。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item" type="button" data-timeline="1" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2015">2015</time><span><strong>Chat-Shire</strong>个人写作与制作身份更加鲜明。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item" type="button" data-timeline="2" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2018">2018</time><span><strong>My Mister</strong>表演事业的重要转折点。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item" type="button" data-timeline="3" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2021">2021</time><span><strong>LILAC</strong>向二十代告别，迎接新的阶段。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item" type="button" data-timeline="4" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2022">2022</time><span><strong>Broker</strong>进入是枝裕和的电影世界。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item" type="button" data-timeline="5" aria-controls="timeline-visual" aria-pressed="false" tabindex="-1">
+                  <time datetime="2025">2025</time><span><strong>Tangerines</strong>一人分饰母女两种人生阶段。</span>
+                </button>
+              </li>
+              <li>
+                <button class="timeline__item is-active" type="button" data-timeline="6" aria-controls="timeline-visual" aria-pressed="true">
+                  <time datetime="2026">2026</time><span><strong>Perfect Crown</strong>以成熙珠之名，进入王室与财阀秩序交织的现代浪漫故事。</span>
+                </button>
+              </li>
+            </ol>
+          </div>
+          <p class="page-folio" aria-hidden="true"><span>02</span><i></i><span>06</span></p>
+        </section>
+
+        <section class="page-view music-view" data-page="music" aria-labelledby="music-title" hidden>
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+          <div class="music-grid">
+            <header class="music-heading">
+              <h1 class="display-title" id="music-title">Music</h1>
+              <p class="section-lede">用歌曲丈量一路走来的时间。</p>
+              <div class="theme-tabs" role="tablist" aria-label="按主题浏览音乐">
+                <button type="button" role="tab" aria-selected="true" data-theme="self">年龄与自我</button>
+                <button type="button" role="tab" aria-selected="false" data-theme="comfort">安慰</button>
+                <button type="button" role="tab" aria-selected="false" data-theme="farewell">告别</button>
+                <button type="button" role="tab" aria-selected="false" data-theme="love">爱</button>
+              </div>
+              <p class="theme-note" id="theme-note" aria-live="polite">
+                从《Palette》的年龄自述开始，她借二十五岁的坐标确认正在成为怎样的人。
+              </p>
+            </header>
+
+            <div class="album-gallery" aria-label="精选专辑封面">
+              <figure class="album-cover album-cover--main is-selected" data-album-cover="0">
+                <img src="./assets/source/albums/album-palette.jpg" alt="IU 专辑 Palette 封面" />
+                <figcaption>Palette · 2017</figcaption>
+              </figure>
+              <figure class="album-cover album-cover--top" data-album-cover="1">
+                <img src="./assets/source/albums/album-love-poem.jpg" alt="IU 专辑 Love Poem 封面" />
+                <figcaption>Love Poem · 2019</figcaption>
+              </figure>
+              <figure class="album-cover album-cover--small" data-album-cover="2">
+                <img src="./assets/source/albums/album-lilac.jpg" alt="IU 专辑 LILAC 封面" />
+                <figcaption>LILAC · 2021</figcaption>
+              </figure>
+              <figure class="album-cover album-cover--small" data-album-cover="3">
+                <img src="./assets/source/albums/album-the-winning.jpg" alt="IU 专辑 The Winning 封面" />
+                <figcaption>The Winning · 2024</figcaption>
+              </figure>
+            </div>
+
+            <div class="album-index">
+              <div class="album-index__head"><span>精选专辑</span><i></i><span aria-hidden="true">→</span></div>
+              <button class="album-row is-active" type="button" data-album="0">
+                <span>01</span><strong>Palette<small>2017 · 10 首歌曲</small></strong><i aria-hidden="true">年龄与自我</i>
+              </button>
+              <button class="album-row" type="button" data-album="1">
+                <span>02</span><strong>Love Poem<small>2019 · 6 首歌曲</small></strong><i aria-hidden="true">安慰</i>
+              </button>
+              <button class="album-row" type="button" data-album="2">
+                <span>03</span><strong>LILAC<small>2021 · 10 首歌曲</small></strong><i aria-hidden="true">告别</i>
+              </button>
+              <button class="album-row" type="button" data-album="3">
+                <span>04</span><strong>The Winning<small>2024 · 5 首歌曲</small></strong><i aria-hidden="true">爱</i>
+              </button>
+              <a
+                class="action-link action-link--primary album-listen"
+                id="album-listen"
+                href="https://y.qq.com/n/ryqq/search?w=IU%20Palette&amp;t=album"
+                target="_blank"
+                rel="noopener noreferrer"
+              >前往官方平台收听 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <p class="page-folio" aria-hidden="true"><span>03</span><i></i><span>06</span></p>
+        </section>
+
+        <section class="page-view acting-view" data-page="acting" aria-labelledby="acting-title" hidden>
+          <img
+            class="acting-backdrop"
+            id="acting-image"
+            src="./assets/source/acting/still-my-mister.png"
+            alt="IU 在电视剧《我的大叔》中饰演李至安"
+          />
+          <div class="acting-shade" aria-hidden="true"></div>
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+
+          <div class="acting-grid">
+            <header class="acting-heading">
+              <h1 class="display-title" id="acting-title">Acting</h1>
+              <p class="section-lede">暂借一段人生，也完整地成为那个人。</p>
+              <p class="acting-role" id="acting-role">李至安 · My Mister</p>
+              <p class="acting-summary" id="acting-summary">
+                在沉默、困境与被理解之间变化，这个角色成为她表演事业的重要转折点。
+              </p>
+              <a
+                class="acting-source"
+                id="acting-source"
+                href="https://tvn.cjenm.com/ko/mymister/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >查看官方资料 <span aria-hidden="true">↗</span></a>
+            </header>
+
+            <div class="role-index" aria-label="代表影视作品">
+              <button class="role-row is-active" type="button" data-role="0">
+                <span>01</span><strong>My Mister<small>2018</small></strong><i>查看角色</i><b aria-hidden="true">→</b>
+              </button>
+              <button class="role-row" type="button" data-role="1">
+                <span>02</span><strong>Hotel Del Luna<small>2019</small></strong><i>查看角色</i><b aria-hidden="true">→</b>
+              </button>
+              <button class="role-row" type="button" data-role="2">
+                <span>03</span><strong>Broker<small>2022</small></strong><i>查看角色</i><b aria-hidden="true">→</b>
+              </button>
+              <button class="role-row" type="button" data-role="3">
+                <span>04</span><strong>Tangerines<small>2025</small></strong><i>查看角色</i><b aria-hidden="true">→</b>
+              </button>
+              <button class="role-row" type="button" data-role="4">
+                <span>05</span><strong>Perfect Crown<small>2026</small></strong><i>查看角色</i><b aria-hidden="true">→</b>
+              </button>
+            </div>
+          </div>
+
+          <div class="cinema-footer" aria-hidden="true">
+            <span>卷宗 05</span><span>精选影视作品</span><span id="frame-code">画面 018</span>
+          </div>
+          <p class="page-folio" aria-hidden="true"><span>04</span><i></i><span>06</span></p>
+        </section>
+
+        <section class="page-view words-view" data-page="words" aria-labelledby="words-title" hidden>
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+          <figure class="words-portrait" id="words-portrait">
+            <img
+              id="words-image"
+              src="./assets/source/interviews/01-wkorea-creative-2021.jpg"
+              alt="IU 为 W Korea 2021 年采访拍摄的粉色背景竖幅写真"
+              decoding="async"
+            />
+            <figcaption id="words-image-caption">W Korea / 2021</figcaption>
+          </figure>
+
+          <div class="words-grid">
+            <header class="words-heading">
+              <h1 class="display-title" id="words-title">Words</h1>
+              <p>关于创作、成长、爱与继续生活。</p>
+            </header>
+
+            <div class="words-statement" aria-live="polite">
+              <p class="words-label">根据公开采访整理的中文译意</p>
+              <p id="words-quote" data-fit="relaxed">作品先于证明自己。</p>
+              <p class="words-original"><span>采访原话</span><q id="words-original" lang="ko">아이유 앨범이라고 해서 무조건 아이유의 자작곡이 들어갈 필요는 없겠더라.</q></p>
+            </div>
+
+            <div class="words-source">
+              <p id="words-source-name">W Korea · 2021</p>
+              <a
+                id="words-source-link"
+                href="https://www.wkorea.com/2021/03/23/hello-goodbye-%EC%95%84%EC%9D%B4%EC%9C%A0/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >阅读原采访 <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="words-index" aria-label="采访观点主题">
+              <button class="word-row is-active" type="button" data-word="0"><span>01</span><strong>创作</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="1"><span>02</span><strong>成长</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="2"><span>03</span><strong>爱</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="3"><span>04</span><strong>听众</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="4"><span>05</span><strong>原则</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="5"><span>06</span><strong>反馈</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="6"><span>07</span><strong>表演</strong><i aria-hidden="true">→</i></button>
+              <button class="word-row" type="button" data-word="7"><span>08</span><strong>继续</strong><i aria-hidden="true">→</i></button>
+            </div>
+          </div>
+          <p class="page-folio" aria-hidden="true"><span>05</span><i></i><span>06</span></p>
+        </section>
+
+        <section class="page-view archive-view" data-page="archive" aria-labelledby="archive-title" hidden>
+          <div class="editorial-rail" aria-hidden="true"><span></span><i></i><i></i><i></i><i></i></div>
+          <span class="archive-number" aria-hidden="true">06</span>
+
+          <div class="archive-grid">
+            <header class="archive-heading">
+              <h1 class="display-title" id="archive-title">About</h1>
+              <p class="archive-kicker">非官方编辑致敬</p>
+              <p class="section-lede">继续聆听。</p>
+              <p class="section-copy">一首歌会结束，一段表演会落幕，但作品仍会在新的听众和观众那里继续发生。</p>
+            </header>
+
+            <div class="archive-art archive-social" aria-label="IU 社交平台账号档案">
+              <div class="archive-social__head">
+                <div>
+                  <span>社交平台索引</span>
+                  <strong>IU / 李知恩</strong>
+                </div>
+                <b aria-hidden="true">@</b>
+              </div>
+              <div class="archive-social__accounts">
+                <a href="https://www.instagram.com/dlwlrma/" target="_blank" rel="noopener noreferrer">
+                  <span>01 / Instagram · 个人</span><strong>@dlwlrma</strong><i aria-hidden="true">↗</i>
+                </a>
+                <a href="https://www.instagram.com/iu_edamofficial/" target="_blank" rel="noopener noreferrer">
+                  <span>02 / Instagram · 官方</span><strong>@iu_edamofficial</strong><i aria-hidden="true">↗</i>
+                </a>
+                <a href="https://www.youtube.com/@dlwlrma" target="_blank" rel="noopener noreferrer">
+                  <span>03 / YouTube · 官方</span><strong>@dlwlrma</strong><i aria-hidden="true">↗</i>
+                </a>
+                <a href="https://x.com/_IUofficial" target="_blank" rel="noopener noreferrer">
+                  <span>04 / X · 官方</span><strong>@_IUofficial</strong><i aria-hidden="true">↗</i>
+                </a>
+                <a href="https://www.tiktok.com/@_iuofficial" target="_blank" rel="noopener noreferrer">
+                  <span>05 / TikTok · 官方</span><strong>@_iuofficial</strong><i aria-hidden="true">↗</i>
+                </a>
+              </div>
+              <p>个人与官方运营账号并列整理 · 账号状态以平台页面为准</p>
+            </div>
+
+            <div class="official-links">
+              <p>作品与官方资料</p>
+              <div>
+                <a href="https://y.qq.com/n/ryqq/search?w=IU&amp;t=singer" target="_blank" rel="noopener noreferrer">QQ 音乐 <span aria-hidden="true">↗</span></a>
+                <a href="https://edam-ent.com/" target="_blank" rel="noopener noreferrer">EDAM <span aria-hidden="true">↗</span></a>
+                <a href="https://www.netflix.com/title/81681535" target="_blank" rel="noopener noreferrer">Netflix <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+
+          <footer class="archive-footer">
+            <p>怀着欣赏整理与制作，作为一份非官方人物档案。</p>
+            <p>本站与 IU、EDAM Entertainment 及相关版权方无隶属关系。</p>
+          </footer>
+          <p class="page-folio" aria-hidden="true"><span>06</span><i></i><span>06</span></p>
+        </section>
+      </main>
+      <p class="fan-use-notice">
+        非官方粉丝创作 · 仅供个人欣赏与设计学习 · 非商业用途 · 相关素材版权归原权利人所有
+      </p>
+    </div>
+  </body>
+</html>
